@@ -1,0 +1,26 @@
+.card{
+    display: flex;
+    width: 400px;
+
+    margin: 10px auto;
+    padding: 20px 10px;
+
+    background : #141204;
+
+    border-bottom: 6px solid #E58C09;
+    justify-content: space-around;
+
+    border-radius: 5px;
+}
+
+.text{
+    color: #F3D9DC;
+    text-align: center;
+}
+
+img{
+    width: 130px;
+    height: 130px;
+    
+    color: #F3D9DC;
+}
